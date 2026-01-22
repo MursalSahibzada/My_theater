@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍿 Mursal Theater 🎥</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="themeMusic" src="Epic_and_Dramatic_Trailer_Music.mp3" autoplay></audio>
+    <section class="theater">
+        <div class="marquee">
+            <p>🎬 Now Showing: Double vision- Enjoy the Show! 🎬</p>
+        </div>
+        <h1>🍿 Mursal Theater 🎥</h1>
+        <div class="light-frame">
+            <div class="lights"></div>
+            <div class="screen">
+            <video src="Double vision.mp4" controls></video>
+            </div>
+            <div class="lights"></div>
+        </div>
+        <div class="buttons">
+            <button onclick="document.querySelector('video').currentTime = 0;">Play Again</button>
+            <button onclick="alert('Thank you for your rating!')">Rate Movie</button>
+        </div>
+    </section>
+</body>
+</html>

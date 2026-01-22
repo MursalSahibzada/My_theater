@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('theater-photo.jpg'); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; 
+    background-attachment: fixed; 
+    font-family: 'Orbitron', sans-serif;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.theater {
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px red, 0 0 20px red;
+}
+
+.light-frame {
+    display: inline-block;
+    position: relative;
+    padding: 20px;
+}
+.lights {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 10px dotted #ff0;
+    border-radius: 20px;
+    pointer-events: none;
+    animation: blink 1.5s infinite alternate;
+}
+
+@keyframes blink {
+    0% { border-color: #ff0; }
+    50% { border-color: #f00; }
+    100% { border-color: #0f0; }
+}
+.screen {
+    border: 5px solid #0da734;
+    border-radius: 15px;
+    padding: 5px;
+    background: #111;
+    box-shadow: 0 0 15px #0da734;
+}
+video {
+    width: 75vw;
+    max-width: 700px;
+    border-radius: 10px;
+}
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    background: red;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    font-size: 1rem;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 10px white;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+.marquee {
+    width: 100%;
+    overflow: hidden;
+    background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+    color: white;
+    padding: 10px 0;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px yellow, 0 0 20px orange;
+}
+
+.marquee p {
+    display: inline-block;
+    white-space: nowrap;
+    animation: scroll 10s linear infinite;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+   }
+}
